@@ -1,0 +1,27 @@
+<h1>Upload Your Image</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <input type="file" name="image"><br><br>
+
+    <button type="submit">
+        Upload
+    </button>
+
+</form>
+
+
+{% if image %}
+
+    <h2>Uploaded Image:</h2>
+
+    <img src="/static/uploads/{{ image }}" width="300">
+
+{% endif %}
+{% if output %}
+
+    <h2>AI Result:</h2>
+
+    <img src="/static/outputs/{{ output }}" width="300">
+
+{% endif %}
